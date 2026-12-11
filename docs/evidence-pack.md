@@ -32,7 +32,7 @@ Added setup/use instructions, repository guidelines, project plan, and this evid
 
 ## Ship
 
-Pending final review and user approval to create a public repository and publish the Pages site. The submission form will be filled only after the repository and live links are verified.
+Published the project to the public GitHub repository and configured GitHub Pages to deploy through the repository's Actions workflow. The first deployment attempts are being checked before treating the live URL as ready for submission.
 
 ## Automate
 
@@ -40,6 +40,6 @@ Added GitHub Actions quality checks for push, pull request, and weekly runs. Sta
 
 ## Evidence links
 
-- Repository: pending publication
-- Live project: pending publication
-- Automated checks: available after repository publication
+- Repository: https://github.com/iamsoankit/stagemate-challenge-planner
+- Live project: https://iamsoankit.github.io/stagemate-challenge-planner/ (deployment pending verification)
+- Automated checks: https://github.com/iamsoankit/stagemate-challenge-planner/actions
