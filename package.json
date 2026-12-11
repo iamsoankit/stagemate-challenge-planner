@@ -1,0 +1,12 @@
+{
+  "name": "stagemate-challenge-planner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local-first planner for the eight stages of a one-month solo build challenge.",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test",
+    "check:evidence": "node scripts/check-evidence-pack.js"
+  },
+  "engines": { "node": ">=18" }
+}

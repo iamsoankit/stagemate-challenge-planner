@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f1eb">
+  <meta name="description" content="A local-first planner for taking a solo project through all eight build lifecycle stages.">
+  <title>StageMate — One-month build planner</title>
+  <link rel="stylesheet" href="src/styles.css">
+  <script defer src="src/core.js"></script>
+  <script defer src="src/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="StageMate home"><span class="brand-mark">S</span><span>StageMate</span></a>
+    <nav aria-label="Main navigation"><a href="#stages">Your stages</a><a href="#evidence">Evidence pack</a></nav>
+    <span class="local-pill"><span></span> Private to this browser</span>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">ONE MONTH · ONE MEANINGFUL BUILD</p>
+        <h1>Keep the whole<br><em>build in view.</em></h1>
+        <p class="hero-intro">A calm workspace for moving from a real problem to a shipped project, with the evidence to show how you got there.</p>
+        <a class="button button-dark" href="#stages">Open your project <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="art-center"><span>8</span><small>stages</small></div>
+        <div class="orbit-tag tag-understand">01 <b>Understand</b></div>
+        <div class="orbit-tag tag-build">03 <b>Build</b></div>
+        <div class="orbit-tag tag-ship">07 <b>Ship</b></div>
+        <div class="orbit-tag tag-automate">08 <b>Automate</b></div>
+      </div>
+    </section>
+
+    <section class="overview" aria-label="Project overview">
+      <div class="overview-title"><span class="eyebrow">YOUR PROJECT</span><h2 id="project-heading">Your build plan</h2></div>
+      <div class="metric metric-progress"><span class="metric-label">LIFECYCLE</span><strong id="progress-count">0 / 8</strong><div class="progress-track"><span id="progress-fill"></span></div><small id="progress-label">0 in progress · 0 complete</small></div>
+      <div class="metric"><span class="metric-label">ONE-MONTH TARGET</span><strong id="deadline-value">Set workshop date</strong><small id="deadline-note">Your target date appears here</small></div>
+      <span id="save-status" class="save-status" role="status" aria-live="polite">Saved in this browser</span>
+    </section>
+
+    <section class="workspace" id="stages">
+      <div class="stage-column">
+        <div class="section-heading"><div><span class="eyebrow">THE LIFECYCLE</span><h2>Eight steps, one result.</h2></div><span class="section-note">Open a stage to add your work.</span></div>
+        <div id="stage-list" class="stage-list"></div>
+      </div>
+      <aside class="side-column">
+        <section class="side-card project-card">
+          <span class="eyebrow">PROJECT SETUP</span>
+          <h2>Name the thing<br>you want to change.</h2>
+          <form id="project-form">
+            <label for="project-title">Project title</label><input id="project-title" maxlength="80" autocomplete="off" placeholder="e.g. StageMate">
+            <label for="owner-name">Builder name <span class="optional">optional</span></label><input id="owner-name" maxlength="80" autocomplete="name" placeholder="Your name">
+            <label for="workshop-date">Workshop attendance date</label><input id="workshop-date" type="date">
+            <p class="field-hint">Your one-month target is calculated from this date. This app stores the plan only in this browser.</p>
+            <label for="problem">The problem I want to solve</label><textarea id="problem" rows="4" maxlength="500" placeholder="What keeps wasting your time or getting in your way?"></textarea>
+          </form>
+        </section>
+
+        <section class="side-card evidence-card" id="evidence">
+          <span class="eyebrow">SHOW YOUR PROCESS</span>
+          <h2>A useful trail,<br>not a blank form.</h2>
+          <p>Record the model and reasoning effort you actually used at each stage, add links to proof, then export a Markdown evidence pack.</p>
+          <button class="button button-accent" id="download-evidence">Download evidence pack <span aria-hidden="true">↗</span></button>
+          <div class="tool-list"><span>Markdown export</span><span>JSON backup + restore</span><span>Calendar reminder</span></div>
+        </section>
+
+        <section class="side-card automate-card">
+          <span class="eyebrow">AUTOMATE</span>
+          <h2>Put the deadline<br>on your calendar.</h2>
+          <p>Export a calendar event with a reminder one week before your one-month target.</p>
+          <button class="button button-outline" id="download-ics" disabled>Download .ics reminder</button>
+        </section>
+      </aside>
+    </section>
+
+    <section class="backup-bar" aria-label="Plan backup">
+      <div><strong>Your plan stays on your device.</strong><span>Export a backup before switching browsers or devices.</span></div>
+      <div class="backup-actions">
+        <button class="text-button" id="export-json">Export backup</button>
+        <label class="text-button import-label" for="import-json">Import backup</label><input class="visually-hidden" id="import-json" type="file" accept="application/json">
+        <button class="text-button danger-text" id="reset-plan">Reset plan</button>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>StageMate <span class="footer-dot">·</span> A small tool for doing the whole thing.</span><label for="submission-notes">Scratchpad <span id="word-count">0 words</span></label></footer>
+  <textarea id="submission-notes" class="scratchpad" rows="2" placeholder="Keep a private note for your final submission. This note is not included in the evidence pack."></textarea>
+</body>
+</html>
