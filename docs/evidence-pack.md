@@ -20,11 +20,11 @@ Implemented the responsive browser UI, shared core helpers, simple local server,
 
 ## Test
 
-Automated cases cover the eight stages, month-end/leap-year deadline clamping, malformed dates, word counting, stage progress, evidence output, calendar escaping, and UTC day differences. See the project test run and CI workflow for results.
+Nine Node tests pass. Cases cover the eight stages, month-end/leap-year deadline clamping, malformed dates, word counting, stage progress, evidence output and unsafe URL rejection, calendar escaping, and UTC day differences. The evidence completeness check also passes.
 
 ## Review
 
-Reviewed the browser code for escaped user content, guarded import shape, local-storage failure messaging, disabled reminders without a valid date, and a server path traversal check. A manual browser review remains part of release verification.
+Reviewed the browser code for escaped user content, guarded import shape, local-storage failure messaging, disabled reminders without a valid date, and a server path traversal check. In the local browser, verified the title/date update, the calculated 2027-01-11 target, and reset behavior.
 
 ## Document
 
