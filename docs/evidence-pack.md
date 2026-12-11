@@ -32,7 +32,7 @@ Added setup/use instructions, repository guidelines, project plan, and this evid
 
 ## Ship
 
-Published the project to the public GitHub repository and configured GitHub Pages to deploy through the repository's Actions workflow. The first deployment attempts are being checked before treating the live URL as ready for submission.
+Published the project to the public GitHub repository and deployed the static app to Vercel. Opened the production URL in Opera and confirmed that the StageMate UI loads.
 
 ## Automate
 
@@ -41,5 +41,5 @@ Added GitHub Actions quality checks for push, pull request, and weekly runs. Sta
 ## Evidence links
 
 - Repository: https://github.com/iamsoankit/stagemate-challenge-planner
-- Live project: https://iamsoankit.github.io/stagemate-challenge-planner/ (deployment pending verification)
+- Live project: https://stagemate-challenge-planner.vercel.app/ (production deployment verified)
 - Automated checks: https://github.com/iamsoankit/stagemate-challenge-planner/actions

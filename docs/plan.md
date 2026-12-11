@@ -28,7 +28,7 @@ Maintain README setup instructions, this plan, repository guidance, and a dated 
 
 ## Ship
 
-Publish the root static app through GitHub Pages and provide the repository and evidence-pack links in the challenge form.
+Publish the root static app through Vercel and provide the repository and evidence-pack links in the challenge form.
 
 ## Automate
 

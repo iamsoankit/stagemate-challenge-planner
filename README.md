@@ -23,7 +23,7 @@ The app stores project data in this browser's local storage. Use **Export backup
 
 ## Publish
 
-The static UI is the repository root and can be hosted with GitHub Pages. The `Deploy Pages` workflow publishes the site on pushes to `main` after Pages is configured to use GitHub Actions. The quality workflow runs the tests and evidence-pack check on pushes, pull requests, and a weekly schedule.
+The static UI is hosted on Vercel at https://stagemate-challenge-planner.vercel.app/. The quality workflow runs the tests and evidence-pack check on pushes, pull requests, and a weekly schedule.
 
 ## Project boundaries
 
